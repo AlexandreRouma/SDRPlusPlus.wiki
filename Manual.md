@@ -22,6 +22,6 @@ The top bar contains the most important controls:
 * The volume controls allow to adjust the volume (duh...) and/or mute the audio of the currently selected VFO.
 * The frequency selector is used to tune the VFO and SDR to the desired frequency.
 * The tuning mode select allows to switch between normal tuning (the offset of the VFO can change and the SDR only retunes when required) or center tuning (where the VFO stays in the middle and the SDR does all the work).
-* The SNR meter shows the [signal to noise ratio](https://en.wikipedia.org/wiki/Signal-to-noise_ratio) of the selected VFO.
+* The SNR meter shows the [signal to noise ratio](https://en.wikipedia.org/wiki/Signal-to-noise_ratio) in decibels of the selected VFO.
 
 # 
