@@ -2,9 +2,8 @@
 
 This manual covers the core controls of SDR++, for specific modules, read the dedicated page.
 
+## Main UI
 ![main ui](https://github.com/AlexandreRouma/SDRPlusPlus/blob/master/wiki/ui_parts.png)
-
-insert image here
 
 * The [top bar](#top-bar) contains the controls and information that has to be accessed quickly.
 * The side menu is where all the modules and settings are displayed.
